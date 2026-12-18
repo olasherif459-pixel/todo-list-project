@@ -105,3 +105,7 @@ This is a full-stack Todo List Application for managing daily tasks using React,
 ## Version Control
 
 This project uses Git and GitHub for version control and collaboration.
+
+## Daily Workflow
+
+This project follows a Git-based development workflow.
