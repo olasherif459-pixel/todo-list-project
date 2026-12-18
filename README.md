@@ -97,3 +97,7 @@ See [DEVELOPMENT.md](./DEVELOPMENT.md) for detailed API documentation, database 
 ## License
 
 MIT
+
+## Project Description
+
+This is a full-stack Todo List Application for managing daily tasks using React, Node.js, Express, and SQLite.
