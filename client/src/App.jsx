@@ -49,7 +49,7 @@ export default function App() {
 
   return (
     <div className={styles.app}>
-      <h1 className={styles.title}>Todo List</h1>
+      <h1 className={styles.title}>My Todo List Manager</h1>
       <TodoForm
         onSubmit={editingTodo ? (data) => handleUpdate(editingTodo.id, data) : handleCreate}
         editingTodo={editingTodo}
