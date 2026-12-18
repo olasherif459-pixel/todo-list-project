@@ -101,3 +101,7 @@ MIT
 ## Project Description
 
 This is a full-stack Todo List Application for managing daily tasks using React, Node.js, Express, and SQLite.
+
+## Version Control
+
+This project uses Git and GitHub for version control and collaboration.
